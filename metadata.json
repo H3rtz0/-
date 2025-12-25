@@ -1,0 +1,5 @@
+{
+  "name": "防火墙策略提取工具",
+  "description": "一个离线工具，用于解析防火墙配置文本文件并将安全策略转换为结构化的 Excel 五元组表格。",
+  "requestFramePermissions": []
+}
